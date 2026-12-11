@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: mindtrack
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --bind 0.0.0.0:$PORT app:application
+    disk:
+      name: mindtrack-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_PATH
+        value: /var/data/mindtrack.db
+      - key: SECRET_KEY
+        generateValue: true
+      - key: HTTPS_ONLY
+        value: '1'
