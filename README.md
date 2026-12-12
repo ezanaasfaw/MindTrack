@@ -2,7 +2,7 @@
 
 **Personal activity and wellbeing analytics.** Log what you do, rate your mood and energy each day, set weekly goals, and see which habits line up with feeling better.
 
-CISC 450 course project, Ezana Asfaw and Hamza Omar.
+CISC 450 course project, Ezana Asfaw, Hamza Omar, and Keri Gagnow.
 Python 3 standard library only · SQLite · server-rendered HTML + SVG charts · no JavaScript framework.
 
 ![Overview](docs/screen-overview.png)
