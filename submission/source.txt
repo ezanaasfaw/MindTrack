@@ -1,0 +1,13 @@
+CISC 450 — MindTrack: Personal Activity and Wellbeing Analytics System
+Group members: Ezana Asfaw, Hamza Omar, Keri Gagnow
+
+GitHub source code repository:
+https://github.com/ezanaasfaw/MindTrack
+
+Installation and running instructions (README.md):
+https://github.com/ezanaasfaw/MindTrack/blob/main/README.md
+
+Live application (optional demonstration):
+https://mindtrack-vqkd.onrender.com
+
+The GitHub repository contains the application's source code and README documentation. Follow the README's installation and running instructions to run the project locally.
