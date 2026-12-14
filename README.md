@@ -7,7 +7,7 @@ MindTrack is a database-driven web application that helps users track daily acti
 
 Users can log activities such as studying, exercising, reading, and socializing. They can record daily mood and energy ratings, review activity history, and explore their progress through interactive charts and SQL-powered analytics.
 
-**CISC 450 — Database Design | University of St. Thomas**
+**CISC 450 - Database Design | University of St. Thomas**
 
 **Project Team:**
 - Ezana Asfaw
